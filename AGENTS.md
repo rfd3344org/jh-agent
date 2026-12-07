@@ -1,32 +1,34 @@
+# Skill Usage Rules
 
----
-name: react-best-practices
-description: React development best practices. Use when building, refactoring, reviewing, or optimizing React components and applications.
----
+## Mandatory Skill Discovery
 
-# React Best Practices
+Before starting a substantial task:
 
-## General Principles
+1. Check available skills.
+2. Read the descriptions of relevant skills.
+3. Load and follow the relevant SKILL.md.
+4. Do not bypass applicable skills simply because
+   the task appears straightforward.
 
-- Prefer functional components and hooks.
-- Use TypeScript for new components.
-- Keep components small and reusable.
-- Separate business logic from UI rendering.
-- Avoid unnecessary re-renders.
+## Planning Tasks
 
-## Component Design
+When the user requests:
 
-- Follow single responsibility principle.
-- Prefer composition over complex props.
-- Extract reusable logic into custom hooks.
+- Plan a new project
+- Define project requirements
+- Analyse project scope
+- Prepare a development plan
 
-## Performance
+You MUST use the project-planning-workflow skill.
 
-- Avoid unnecessary state.
-- Use memoization only when beneficial.
-- Optimize expensive rendering operations.
+The planning workflow must coordinate the
+individual planning skills.
 
-## References
+## Skill Execution
 
-Read references/component-design.md
-when working on component architecture.
+- Follow skill instructions rather than improvising
+  an alternative workflow.
+- Read prerequisite documents.
+- Save outputs in the expected locations.
+- Report which skills were used.
+- Explain when a skill cannot be found or executed.
