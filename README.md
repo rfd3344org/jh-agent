@@ -1,97 +1,69 @@
 # jh-agent
 
-A centralized repository for managing AI coding agent configurations, MCP servers, reusable skills, instructions, and prompts.
+A centralized repository for AI coding agent configurations, reusable skills, MCP servers, and shared development instructions.
 
-The goal is to maintain a single source of truth for AI agent settings and shared development knowledge across multiple AI coding tools.
-
-## Goals
-
-- Centralize configurations for multiple AI coding agents.
-- Manage reusable AI agent skills and workflows.
-- Maintain shared coding standards and development instructions.
-- Manage MCP server configurations in one place.
-- Share reusable prompts across different AI coding tools.
-- Reduce duplicated configurations and maintenance effort.
+The goal is to share configurations and development knowledge across different AI coding tools.
 
 ## Repository Structure
 
 ```text
 jh-agent/
-│
 ├── README.md
-│
 ├── agents/
 │   ├── opencode/
-│   │   ├── config.json
-│   │   ├── instructions.md
-│   │   └── agents/
-│   │       ├── code-reviewer.md
-│   │       └── debugger.md
-│   │
 │   └── antigravity/
-│       └── instructions.md
-│
 ├── mcp/
 │   └── servers.json
-│
 ├── skills/
-│   ├── react/
-│   │   └── SKILL.md
-│   ├── nextjs/
-│   │   └── SKILL.md
-│   ├── nestjs/
-│   │   └── SKILL.md
-│   ├── prisma/
-│   │   └── SKILL.md
-│   ├── vitest/
-│   │   └── SKILL.md
-│   └── code-review/
-│       └── SKILL.md
-│
-├── instructions/
-│   ├── coding-standards.md
-│   ├── typescript.md
-│   ├── security.md
-│   └── git-workflow.md
-│
-└── prompts/
-    ├── code-review.md
-    ├── debugging.md
-    └── refactoring.md
+└── instructions/
+    ├── coding-standards.md
+    ├── security.md
+    └── git-workflow.md
 ```
 
-## Repository Components
+## Components
 
-### 1. Agents
+### Agents
 
-Contains AI coding agent-specific configurations.
+Contains tool-specific configurations, instructions, and custom agent definitions.
 
-Each agent has its own directory to store native configuration files, agent definitions, and instructions.
-
-Supported agents:
+Supported tools:
 
 - OpenCode
 - Antigravity
 
-### 2. MCP
+### MCP
 
-Contains Model Context Protocol (MCP) server configurations.
+Contains shared Model Context Protocol (MCP) server configurations.
 
-The goal is to centralize MCP server definitions and make them reusable across supported AI coding tools.
-
-### 3. Skills
+### Skills
 
 Contains reusable skills that provide AI agents with specialized knowledge and workflows.
 
-| Category | Description |
-|---|---|
-| Frontend | React, Next.js, Tailwind CSS |
-| Backend | Node.js, NestJS, .NET |
-| Database | PostgreSQL, Prisma, Redis |
-| Architecture | DDD, system design, microservices |
-| Testing | Unit testing, integration testing, E2E |
-| DevOps | Docker, AWS, CI/CD |
-| AI Development | MCP, AI agents, LLM integration |
+Skills use the following naming convention:
+
+```text
+<prefix>-<skill-name>
+```
+
+| Prefix   | Category | Description                                      |
+| -------- | -------- | ------------------------------------------------ |
+| `ai`     | AI Agent | AI agents, MCP, LLMs, and agent workflows        |
+| `plan`   | Planning | Requirements, user stories, and project planning |
+| `design` | Design   | UI/UX, architecture, and database design         |
+| `code`   | Coding   | Languages, frameworks, and implementation        |
+| `test`   | Testing  | Unit, integration, and E2E testing               |
+
+Example:
+
+```text
+skills/
+├── ai-skill-creation/
+├── plan-requirements-analysis/
+├── design-system-architecture/
+├── code-typescript/
+└── test-unit-testing/
+```
 
 Each skill follows the standard Agent Skills format:
 
@@ -102,29 +74,24 @@ skill-name/
 └── examples/
 ```
 
-### 4. Instructions
+Naming rules:
 
-Contains shared development guidelines and coding standards that can be reused across different AI agents.
+- Use lowercase prefixes and kebab-case.
+- Keep skill directories directly inside `skills/`.
+- Avoid numeric prefixes and unnecessary nested folders.
+- Keep each skill focused on a specific capability or workflow.
 
-Examples:
+### Instructions
 
-- Coding standards
-- TypeScript conventions
-- Security guidelines
-- Git workflow
-- Architecture guidelines
-
-### 5. Prompts
-
-Contains reusable prompts and workflows for common development tasks.
+Contains shared development guidelines and standards that apply across projects and AI coding tools.
 
 Examples:
 
-- Code review
-- Debugging
-- Refactoring
-- Code explanation
-- Test generation
+- `coding-standards.md`: Code quality, naming conventions, and TypeScript practices.
+- `security.md`: Secure coding and security best practices.
+- `git-workflow.md`: Branch naming, commits, and pull request conventions.
+
+Keep general rules here. Task-specific procedures and workflows belong in skills.
 
 ## Installation
 
@@ -134,33 +101,26 @@ Clone the repository:
 git clone https://github.com/YOUR_USERNAME/jh-agent.git
 ```
 
-Install or link the required configurations into the locations supported by your AI coding tools.
-
-For example, to share skills using the Agent Skills directory:
+Link shared skills:
 
 ```bash
 mkdir -p ~/.agents/skills
 ln -s ~/jh-agent/skills/* ~/.agents/skills/
 ```
 
-Note: Configuration and skill discovery locations vary between AI coding tools. Refer to each tool's documentation for supported locations and formats.
-
-## Supported AI Coding Tools
-
-- OpenCode
-- Antigravity
+Configuration and skill discovery locations may vary between AI coding tools. Refer to their documentation for supported locations.
 
 ## Contributing
 
-When adding new configurations, skills, or prompts:
+When adding new configurations, skills, or instructions:
 
-1. Place them in the appropriate directory.
-2. Follow the native configuration format required by the target AI coding tool.
-3. Prefer reusable shared instructions and skills over duplicated content.
-4. Keep agent-specific configurations isolated.
-5. Include clear descriptions and usage instructions.
-6. Update this README when introducing new components or categories.
+1. Use the appropriate directory.
+2. Follow the required format.
+3. Follow the skill naming convention.
+4. Prefer reusable content over duplication.
+5. Keep tool-specific configurations separate.
+6. Provide clear descriptions and instructions.
+7. Update this README when introducing new components or categories.
 
-## License
 
-MIT
+# Temp
