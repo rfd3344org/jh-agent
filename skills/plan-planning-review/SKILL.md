@@ -1,5 +1,5 @@
 ---
-name: planning-review
+name: plan-planning-review
 description: >
   Audit project planning documents for completeness, consistency, traceability,
   testability, scope alignment, and readiness for architecture and development.

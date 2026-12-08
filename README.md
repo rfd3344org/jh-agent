@@ -4,7 +4,7 @@ A centralized repository for AI coding agent configurations, reusable skills, MC
 
 The goal is to share configurations and development knowledge across different AI coding tools.
 
-## Repository Structure
+# Repository Structure
 
 ```text
 jh-agent/
@@ -21,9 +21,7 @@ jh-agent/
     └── git-workflow.md
 ```
 
-## Components
-
-### Agents
+## Agents
 
 Contains tool-specific configurations, instructions, and custom agent definitions.
 
@@ -32,11 +30,11 @@ Supported tools:
 - OpenCode
 - Antigravity
 
-### MCP
+## MCP
 
 Contains shared Model Context Protocol (MCP) server configurations.
 
-### Skills
+## Skills
 
 Contains reusable skills that provide AI agents with specialized knowledge and workflows.
 
@@ -81,7 +79,7 @@ Naming rules:
 - Avoid numeric prefixes and unnecessary nested folders.
 - Keep each skill focused on a specific capability or workflow.
 
-### Instructions
+## Instructions
 
 Contains shared development guidelines and standards that apply across projects and AI coding tools.
 
@@ -93,7 +91,7 @@ Examples:
 
 Keep general rules here. Task-specific procedures and workflows belong in skills.
 
-## Installation
+# Installation
 
 Clone the repository:
 
@@ -110,7 +108,7 @@ ln -s ~/jh-agent/skills/* ~/.agents/skills/
 
 Configuration and skill discovery locations may vary between AI coding tools. Refer to their documentation for supported locations.
 
-## Contributing
+# Contributing
 
 When adding new configurations, skills, or instructions:
 
@@ -121,6 +119,5 @@ When adding new configurations, skills, or instructions:
 5. Keep tool-specific configurations separate.
 6. Provide clear descriptions and instructions.
 7. Update this README when introducing new components or categories.
-
 
 # Temp

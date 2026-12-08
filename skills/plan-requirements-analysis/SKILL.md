@@ -1,5 +1,5 @@
 ---
-name: requirements-analysis
+name: plan-requirements-analysis
 description: >
   Analyse and document functional and non-functional requirements, business
   rules, constraints, integrations, and system behaviours for a software
@@ -98,6 +98,6 @@ explain any project-specific prioritisation scheme.
 - [ ] No unsupported requirements have been invented.
 
 ## Handoff
-Provide the requirements to `user-story-creation` and `mvp-scope-definition`.
+Provide the requirements to `plan-user-story-creation` and `plan-mvp-scope-definition`.
 Keep IDs stable when refining the document; do not silently delete or renumber
 requirements.

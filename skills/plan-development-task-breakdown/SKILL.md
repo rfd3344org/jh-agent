@@ -1,5 +1,5 @@
 ---
-name: development-task-breakdown
+name: plan-development-task-breakdown
 description: >
   Break approved requirements, user stories, and MVP scope into small,
   actionable, verifiable engineering tasks with dependencies and completion
@@ -84,6 +84,6 @@ Create `docs/planning/development-plan.md` with:
 - [ ] Out-of-scope work is not accidentally included.
 
 ## Handoff
-Pass the backlog to `planning-review`. After approval, it can be converted into
+Pass the backlog to `plan-planning-review`. After approval, it can be converted into
 GitHub Issues or another project-management system. Do not create issues or
 modify external systems unless explicitly asked and authorised.

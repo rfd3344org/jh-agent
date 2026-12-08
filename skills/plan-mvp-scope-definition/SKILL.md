@@ -1,5 +1,5 @@
 ---
-name: mvp-scope-definition
+name: plan-mvp-scope-definition
 description: >
   Define a realistic minimum viable product by prioritising validated user
   needs and requirements, setting release boundaries, and documenting what is
@@ -70,6 +70,6 @@ Create `docs/planning/mvp-scope.md` with:
 - [ ] Scope has not been silently expanded.
 
 ## Handoff
-Pass the agreed MVP boundary to `technical-feasibility-analysis` and
-`development-task-breakdown`. Reassess scope when material risks or constraints
+Pass the agreed MVP boundary to `plan-technical-feasibility-analysis` and
+`plan-development-task-breakdown`. Reassess scope when material risks or constraints
 are discovered.

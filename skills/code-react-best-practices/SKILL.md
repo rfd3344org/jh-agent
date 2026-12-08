@@ -1,6 +1,6 @@
 
 ---
-name: react-best-practices
+name: code-react-best-practices
 description: React development best practices. Use when building, refactoring, reviewing, or optimizing React components and applications.
 ---
 

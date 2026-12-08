@@ -1,5 +1,5 @@
 ---
-name: typescript
+name: code-typescript
 description: TypeScript development best practices, type safety, and coding conventions. Use when writing, reviewing, or refactoring TypeScript code.
 ---
 

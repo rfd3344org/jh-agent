@@ -1,5 +1,5 @@
 ---
-name: project-discovery
+name: plan-project-discovery
 description: >
   Discover and clarify a software project idea, its problem, goals, users,
   business context, constraints, assumptions, and success measures. Use when
@@ -74,5 +74,5 @@ Create `docs/planning/project-overview.md` with:
 - [ ] No solution or technology choice is presented as approved without evidence.
 
 ## Handoff
-Pass the approved project overview to `requirements-analysis`. If discovery is
+Pass the approved project overview to `plan-requirements-analysis`. If discovery is
 incomplete, continue with the unresolved questions rather than inventing answers.

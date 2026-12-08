@@ -1,5 +1,5 @@
 ---
-name: user-story-creation
+name: plan-user-story-creation
 description: >
   Convert approved product requirements and user needs into prioritised user
   stories with testable acceptance criteria and relevant edge cases. Use when
@@ -84,5 +84,5 @@ The example is illustrative only; adapt it to the actual product requirements.
 - [ ] Unknown business decisions are questions, not guesses.
 
 ## Handoff
-Pass stories to `mvp-scope-definition` and `development-task-breakdown`.
+Pass stories to `plan-mvp-scope-definition` and `plan-development-task-breakdown`.
 Keep story IDs stable across revisions.

@@ -1,5 +1,5 @@
 ---
-name: technical-feasibility-analysis
+name: plan-technical-feasibility-analysis
 description: >
   Assess the technical feasibility, major risks, dependencies, integration
   complexity, and operational implications of a proposed software project or
