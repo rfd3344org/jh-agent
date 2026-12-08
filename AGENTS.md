@@ -19,7 +19,7 @@ When the user requests:
 - Analyse project scope
 - Prepare a development plan
 
-You MUST use the project-planning-workflow skill.
+You MUST use the plan-project-workflow skill.
 
 The planning workflow must coordinate the
 individual planning skills.

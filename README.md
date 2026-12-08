@@ -57,10 +57,14 @@ Example:
 ```text
 skills/
 ├── ai-skill-creation/
-├── plan-requirements-analysis/
+├── plan-project-workflow/
+├── plan-project-definition/
+├── plan-stories-and-mvp/
 ├── design-system-architecture/
 ├── code-typescript/
-└── test-unit-testing/
+├── code-react-native/
+├── code-expo/
+└── test-react-native/
 ```
 
 Each skill follows the standard Agent Skills format:

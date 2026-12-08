@@ -1,17 +1,18 @@
 ---
 name: code-typescript
-description: TypeScript development best practices, type safety, and coding conventions. Use when writing, reviewing, or refactoring TypeScript code.
+description: Write, review, or refactor TypeScript code with clear, safe types.
 ---
 
-# TypeScript Guidelines
+# TypeScript Development
 
-- Use strict TypeScript wherever possible.
-- Avoid `any`; prefer `unknown` when the type is uncertain.
-- Use meaningful type and interface names.
-- Prefer type inference when it improves readability.
-- Define explicit return types for public APIs.
-- Avoid unnecessary type assertions.
-- Prefer reusable types over duplicated definitions.
-- Handle errors explicitly.
-- Keep functions small and focused.
-- Follow the existing project conventions.
+## Purpose
+
+Keep TypeScript code readable and type-safe.
+
+## Instructions
+
+- Follow the project's TypeScript version and conventions.
+- Prefer precise types; use `unknown` instead of `any` for uncertain values.
+- Avoid unnecessary type assertions and duplicated type definitions.
+- Handle errors and nullable values explicitly.
+- Keep functions focused and public APIs clear.
