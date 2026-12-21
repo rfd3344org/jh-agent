@@ -1,11 +1,60 @@
 ---
 name: ai-skill-creation
-description: Create or update repository skills when asked.
+description: Create, update, and review reusable agent skills. Use when asked to create a new skill, improve an existing skill, or review skill structure and instructions.
 ---
 
 # Skill Creation
 
-- If the purpose or requirements are unclear, ask before creating.
-- Check similar skills and use `templates/skill-template.md`.
-- Keep instructions clear and focused.
-- Check names, paths, and frontmatter.
+## Purpose
+
+Create clear, focused, and reusable agent skills following consistent repository standards.
+
+## Workflow
+
+1. **Understand** — Identify the skill's purpose, scope, expected behavior, and use cases. Ask questions if essential requirements are unclear.
+2. **Design** — Check existing skills and repository conventions, then define responsibilities, boundaries, workflow, and expected outputs.
+3. **Implement** — Create or update `SKILL.md` and necessary supporting files. Check the result for consistency and compliance with repository conventions.
+
+## Guidelines
+
+- [MUST] Use a short, descriptive, lowercase kebab-case name.
+- [MUST] Keep instructions concise, actionable, and easy to follow.
+- [MUST] Define clear boundaries to avoid overlapping responsibilities.
+- [MUST] Specify expected outputs when the skill produces artifacts.
+- [MUST] Ask before making significant changes outside the requested scope.
+- [SHOULD] Make skills independently understandable without relying on unnecessary external context.
+- [SHOULD] Prioritize project-specific conventions and non-obvious constraints; omit generic knowledge.
+
+- [SHOULD] Document relevant Gotchas when known; do not invent them.
+- [SHOULD] Prefer referencing existing instructions over duplicating them.
+- [SHOULD] Use supporting files only when they provide meaningful value.
+- [AVOID] Adding unnecessary explanations, examples, or complex workflows.
+- [AVOID] Creating duplicate skills or turning general coding standards into skills.
+- [AVOID] Over-engineering simple skills.
+
+- [NEVER] Modify unrelated skills or instructions.
+
+## Output
+
+### File Organization
+
+Start with `SKILL.md` only. Add directories when necessary. Use the following structure when additional files are needed:
+
+- `SKILL.md` — Main instructions and workflow.
+- `references/` — Supporting guidelines and detailed knowledge.
+- `templates/` — Reusable output templates.
+- `scripts/` — Executable helper scripts.
+
+### SKILL.md sections
+
+Keep the structure minimal. Include only sections that add value.
+
+Use the following sections when relevant:
+
+- Purpose
+- When to Use
+- Workflow
+- Guidelines
+- Output
+- Boundaries
+- Gotchas: environment-specific facts that defy reasonable assumptions
