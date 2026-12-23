@@ -4,13 +4,13 @@ trigger: always_on
 
 # Skill Labels
 
-- Labels are human-managed. AI must interpret and preserve them but never add, remove, rename, or modify them.
+Labels are human-managed. AI must interpret and preserve existing labels exactly as defined. Never add, remove, rename, or modify labels.
 
-| Label         | Meaning                | Agent Behaviour                     |
-| ------------- | ---------------------- | ----------------------------------- |
-| `[HumanOnly]` | Human-readable only.   | Not applied; only labelled content. |
-| `[MUST]`      | Mandatory requirement. | Always follow.                      |
-| `[SHOULD]`    | Recommended practice.  | Follow by default.                  |
-| `[AVOID]`     | Discouraged practice.  | Avoid unless justified.             |
-| `[NEVER]`     | Strict prohibition.    | Never perform.                      |
-| `[CHECKLIST]` | Verification items.    | Check each item.                    |
+| Label         | Behaviour                                      |
+| ------------- | ---------------------------------------------- |
+| `[HumanOnly]` | Human-readable only; not an agent instruction. |
+| `[MUST]`      | Always follow.                                 |
+| `[SHOULD]`    | Follow by default.                             |
+| `[AVOID]`     | Avoid unless justified.                        |
+| `[NEVER]`     | Never perform.                                 |
+| `[CHECKLIST]` | Verify every item.                             |
