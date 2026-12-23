@@ -14,4 +14,4 @@ bash agents/antigravity/setup-antigravity.sh
 
 
 # temp
-- test 1
+- test 2
