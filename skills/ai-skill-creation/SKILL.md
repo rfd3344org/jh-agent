@@ -15,7 +15,6 @@ Create clear, focused, and reusable agent skills following consistent repository
 2. **Design** - Check existing skills and repository conventions, then define responsibilities, boundaries, workflow, and expected outputs.
 3. **Implement** - Create or update `SKILL.md` and necessary supporting files. Check the result for consistency and compliance with repository conventions.
 
-
 ## Guidelines
 
 - [MUST] Use a short, descriptive, lowercase kebab-case name.
@@ -37,22 +36,20 @@ Create clear, focused, and reusable agent skills following consistent repository
 
 ### File Organization
 
-Start with `SKILL.md` only. Add directories when necessary. Use the following structure when additional files are needed:
+- [SHOULD] Start with `SKILL.md` only.
+- [SHOULD] Use the following structure when additional files are needed:
+  - `SKILL.md` : Main instructions and workflow
+  - `assets/` : Templates, images, and other resources
+  - `references/` : Supporting guidelines and detailed knowledge
+  - `scripts/` : Executable helper scripts
 
-- `SKILL.md` : Main instructions and workflow
-- `assets/` : Templates, images, and other resources
-- `references/` : Supporting guidelines and detailed knowledge
-- `scripts/` : Executable helper scripts
+### SKILL.md file
 
-### SKILL.md sections
-
-Keep the structure minimal. Include only sections that add value.
-
-Use the following sections when relevant:
-
-- Purpose
-- When to Use
-- Workflow
-- Guidelines
-- Output
-- Gotchas — Non-obvious environment-specific behaviors, limitations, or pitfalls that could cause mistakes.
+- [SHOULD] Keep the structure minimal. Include only sections that add value.
+- [MUST] Only use the following sections when relevant:
+  - Purpose
+  - When to Use
+  - Workflow
+  - Guidelines
+  - Output
+  - Gotchas — Non-obvious environment-specific behaviors, limitations, or pitfalls that could cause mistakes.
